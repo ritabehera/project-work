@@ -1,8 +1,16 @@
-const express = require('express');
+import express from "express";
+import dotenv from "dotenv";
+
+import dbConnect from "./config/dbConfig.js";
+
+dotenv.config();
+
+dbConnect();
+
 const app = express()
 const port = 3000
 
-app.get('/', (req, res) => {
+app.get('/helo', (req, res) => {
   res.send('Hello World!')
 })
 
