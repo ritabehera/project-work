@@ -1,14 +1,26 @@
-import mongoose from 'mongoose';
+import mongoose from "mongoose";
 const { Schema } = mongoose;
 
 const usersSchema = new Schema({
-  name:String,
-  userName:String,
-  password:String,
-
-  date:{typr:date,
-    default:Date.now}
+    name: {
+        type: String,
+        required: true,
+    },
+    userName: {
+        type: String,
+        required: true,
+        unique: true,
+    },
+    password: {
+        type: String,
+        required: true,
+    },
+    date: {
+        type: Date,
+        default: Date.now,
+    },
 });
-const Blog = mongoose.model('users', usersSchema);
 
-export default users;
+const Users = mongoose.model("Users", usersSchema);
+
+export default Users;
