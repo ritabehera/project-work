@@ -4,8 +4,8 @@ import path from "path";
 import { fileURLToPath } from "url";
 
 import dbConnect from "./config/dbConfig.js";
-import tasksRoute from "./routes/tasks.routes.js";
-import usersRoute from "./routes/users.routes.js";
+import tasksRoute from "./routes/tasks.route.js";
+import usersRoute from "./routes/users.route.js";
 
 dotenv.config();
 
